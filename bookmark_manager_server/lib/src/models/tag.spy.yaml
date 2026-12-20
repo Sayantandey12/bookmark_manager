@@ -1,0 +1,9 @@
+class: Tag
+table: tag
+fields:
+  ownerId: UuidValue
+  name: String
+indexes:
+  tag_owner_name_idx:
+    fields: ownerId, name
+    unique: true

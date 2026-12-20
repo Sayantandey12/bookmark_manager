@@ -1,0 +1,16 @@
+class: Bookmark
+table: bookmark
+fields:
+  ownerId: UuidValue
+  url: String
+  title: String
+  collection: String
+  tagsCsv: String
+  isFavourite: bool
+  isDead: bool
+  lastStatusCode: int?
+  lastCheckedAt: DateTime?
+  createdAt: DateTime
+indexes:
+  bookmark_owner_idx:
+    fields: ownerId, createdAt
